@@ -1,0 +1,700 @@
+Create a fully loaded, modern, professional landing page for a SaaS/product called **Nexora RealtyOS**.
+
+Nexora RealtyOS is a complete real-estate business operating system built for real-estate agencies, brokers, land developers, and housing companies in Nepal.
+
+Important design direction:
+The website should NOT use a dark, sharp, neon, cyber, or overly tech-heavy theme. Avoid harsh navy backgrounds, strong glowing effects, overly saturated colors, and aggressive startup visuals.
+
+Instead, design the landing page with a **soft, clean, real-estate-focused theme similar to Placester-style websites**.
+
+Use an easy-going, elegant, trustworthy color palette:
+
+* Warm white / off-white background
+* Soft beige / cream sections
+* Muted sage green or soft teal accents
+* Light sky blue accents if needed
+* Charcoal or dark slate text
+* Minimal gold only as a subtle premium accent
+* Lots of whitespace
+* Rounded cards
+* Soft shadows
+* Clean real-estate imagery
+* Calm professional typography
+
+The page should feel like:
+
+* Premium real-estate software
+* Clean property technology platform
+* Friendly and easy to understand
+* Trustworthy for Nepali agencies
+* Professional but not intimidating
+* Modern but not flashy
+
+Avoid:
+
+* Neon purple/blue gradients
+* Cyber dashboard look
+* Heavy dark sections
+* Overly sharp contrast
+* Giant dramatic typography
+* Complex animations
+* Too much visual clutter
+
+The landing page should feel like a real estate SaaS website, not a crypto/startup dashboard.
+
+---
+
+# Product Name
+
+**Nexora RealtyOS**
+
+# Main Message
+
+**Website Matra Haina — Complete Real-Estate Business System**
+
+# Main Tagline
+
+**Listings Dekhi Leads Samma, Leads Dekhi Deals Samma**
+
+# Core Positioning
+
+Nexora RealtyOS is not just a website builder. It gives real-estate businesses their own professional website, property listing system, buyer lead dashboard, CRM, site visit tracking, follow-up reminders, agent dashboard, social media control, and property video management from one entry point.
+
+Agencies can choose from ready-made real-estate website templates, provide their agency details and listings, and get their website, dashboard, lead forms, WhatsApp/Viber buttons, and basic setup ready in around 30 minutes.
+
+For agencies that want a more unique brand presence, the Plus and Pro plans allow custom website design. The agency can either share their own design idea, reference website, color preference, layout preference, or branding style — or Nexora can create a custom website design for them.
+
+Important product message:
+
+**Choose a template and go live fast — or build a custom real-estate website that matches your brand.**
+
+---
+
+# Page Structure
+
+## 1. Header / Navbar
+
+Create a clean sticky navbar with:
+
+* Logo: Nexora RealtyOS
+* Nav links:
+
+  * Features
+  * How It Works
+  * Templates
+  * Pricing
+  * Who It’s For
+  * FAQ
+* CTA button:
+
+  * **Book a Demo**
+
+Navbar design:
+
+* White or warm white background
+* Soft border bottom
+* Minimal shadow
+* Charcoal text
+* Accent color for “RealtyOS”
+* CTA button in soft teal or warm gold
+
+---
+
+## 2. Hero Section
+
+Create a clean, spacious hero section with a light background.
+
+Suggested background:
+
+* Off-white / cream
+* Subtle real-estate building image or abstract soft shapes
+* No dark cyber background
+
+Headline:
+**Not Just a Website. A Complete Real-Estate Sales System.**
+
+Subheadline:
+**Nexora RealtyOS helps real-estate agencies and developers manage property listings, capture buyer leads, schedule site visits, track follow-ups, manage agents, control social media content, manage property videos, and close more deals — all from one platform.**
+
+Supporting line:
+**Choose a ready-made template and go live fast, or upgrade to a custom website design built around your agency’s brand.**
+
+CTA buttons:
+
+* **Book a Free Demo**
+* **Choose Your Template**
+* **View Pricing**
+
+Value badges:
+
+* **Setup in 30 Minutes**
+* **Built for Nepali Real Estate**
+* **Listings, Leads & Deals in One Dashboard**
+* **Social Media & Videos from One Entry Point**
+
+Hero visual:
+Show a clean dashboard mockup in a soft card style, not a dark dashboard.
+
+Dashboard should show:
+
+* Property listings
+* Buyer leads
+* Site visits
+* Follow-ups
+* Deals
+* Social media/video control
+* Agent dashboard
+* Analytics
+* Website template preview
+
+Dashboard design:
+
+* White background
+* Soft rounded cards
+* Muted teal, sage, beige, and blue accents
+* Simple charts
+* Clean property cards
+
+---
+
+## 3. Problem Section
+
+Title:
+**Real-Estate Businesses Are Losing Leads Because Everything Is Scattered**
+
+Explain that many real-estate businesses in Nepal manage:
+
+* Facebook posts
+* WhatsApp/Viber messages
+* Phone calls
+* Property photos
+* Site visit notes
+* Buyer follow-ups
+* Agent tasks
+* Social media content
+* Property videos
+* Website updates
+* Property status updates
+
+all separately.
+
+Because of this, agencies may face:
+
+* Missed serious buyers
+* Forgotten follow-ups
+* Delayed replies
+* Outdated property listings
+* Confusion about which buyer asked about which property
+* Agents not knowing who is handling which lead
+* Difficulty updating website listings manually
+* Social media and video content becoming hard to manage
+* Lost deals due to poor tracking
+
+Add emotional line:
+**Your properties were never the problem. Your system was.**
+
+Design:
+Use a soft two-column layout:
+Left side: calm illustration or photo of scattered tools/messages
+Right side: clean text cards showing the problems
+Do not make it too dramatic or dark.
+
+---
+
+## 4. Solution Section
+
+Title:
+**Nexora RealtyOS Brings Everything Into One System**
+
+Explain:
+Instead of managing your real-estate business through scattered messages, notebooks, random posts, and outdated website pages, Nexora RealtyOS gives you a clear dashboard to manage listings, leads, agents, site visits, follow-ups, social content, property videos, and deals.
+
+Show this flow visually:
+
+**Website Template → Property Listing → Buyer Lead → Site Visit → Follow-up → Deal**
+
+Add line:
+**One dashboard. One entry point. Complete control.**
+
+Design:
+Use a soft horizontal step flow with icons and arrows.
+Use muted teal/gold accent icons.
+
+---
+
+## 5. Website Template Section
+
+Title:
+**Choose Your Website Template and Go Live Fast**
+
+Explain:
+With Nexora RealtyOS, agencies do not need to build a website from scratch. They can choose from professional real-estate website templates designed specifically for agencies, brokers, developers, land sellers, and rental businesses.
+
+Include:
+
+* Choose a ready-made template
+* Add agency logo, contact details, location, and social links
+* Add or send property listings
+* Activate inquiry forms
+* Add WhatsApp/Viber/call buttons
+* Connect leads to the dashboard
+* Go live quickly with a professional real-estate website
+
+Mention:
+The Basic plan is perfect for agencies that want a professional website quickly using ready-made templates.
+
+The Plus and Pro plans are for agencies that want more customization, including their own design style, reference website, colors, layout, branding, or a custom design created by Nexora.
+
+CTA:
+**Choose Your Template**
+
+Design:
+Show 3 website template preview cards:
+
+* Agency Website
+* Land Developer Website
+* Housing Project Website
+
+Cards should look clean, modern, and real-estate focused.
+
+---
+
+## 6. Main Features Section
+
+Title:
+**Everything Your Real-Estate Business Needs in One Platform**
+
+Create clean feature cards for all these features:
+
+### Professional Real-Estate Website
+
+Each agency gets its own professional website to showcase properties, company profile, contact details, agents, projects, and inquiry forms.
+
+### Ready-Made Website Templates
+
+Agencies can choose from professional templates and get set up quickly without technical knowledge.
+
+### Custom Website Design
+
+Available in Plus and Pro plans. Agencies can share their own design idea, reference website, colors, layout, or branding preference — or Nexora can create a custom design for them.
+
+### Property Listing Management
+
+Add and manage houses, land, apartments, rentals, commercial spaces, and development projects from one dashboard.
+
+### Buyer Lead CRM
+
+Capture buyer name, phone number, interested property, source, lead status, budget, and follow-up notes.
+
+### Site Visit Booking
+
+Allow interested buyers to request site visits directly from the website.
+
+### Follow-up Reminders
+
+Track which buyers need to be contacted and when, so serious leads are not forgotten.
+
+### Agent Dashboard
+
+Assign leads to agents and track which agent is handling which buyer or property.
+
+### WhatsApp, Viber & Call Actions
+
+Let buyers contact the agency easily through call, WhatsApp, Viber, and inquiry forms.
+
+### Social Media Control
+
+Manage property promotion and social media content from a single entry point.
+
+### Property Video Management
+
+Organize and promote property videos and reels for listings.
+
+### Lead Source Tracking
+
+Know whether a lead came from website, Facebook, WhatsApp, Viber, call, referral, or campaign.
+
+### Dashboard Analytics
+
+Track website visitors, property views, leads, site visits, lead sources, and deal progress.
+
+### Nepal-Specific Real Estate Support
+
+Support real-estate workflows used in Nepal, including local buying behavior, direct calls, WhatsApp/Viber communication, land/house/apartment listings, and agency-based sales.
+
+Design:
+Use soft white cards on cream background.
+Use simple line icons.
+Do not overcrowd. Use 3-column desktop, 1-column mobile.
+
+---
+
+## 7. “Choose Your Template. Go Live in 30 Minutes.” Section
+
+Title:
+**Choose Your Website Template and Get Everything Set Up in 30 Minutes**
+
+Explain:
+Nexora RealtyOS is designed for real-estate agencies that want to go digital quickly without technical difficulty. Agencies can choose from ready-made professional real-estate website templates, share their agency details and property listings, and get their website and dashboard ready fast.
+
+Include setup flow:
+
+1. Choose your real-estate website template
+2. Share your agency details and contact information
+3. Add or send your property listings
+4. Activate your lead forms, WhatsApp/Viber buttons, and call actions
+5. Start receiving buyer inquiries in your dashboard
+
+Supporting text:
+With the Basic plan, agencies can choose from ready-made templates and go live quickly. With Plus and Pro, agencies can request a custom website design based on their brand, preferred layout, colors, or reference design.
+
+CTA:
+**Start Your Setup**
+
+Design:
+Use a simple 5-step vertical or horizontal process.
+Use soft icons and calm colors.
+
+---
+
+## 8. Social Media & Video Control Section
+
+Title:
+**Control Social Media & Property Videos from One Entry Point**
+
+Explain:
+Real-estate businesses often post listings on Facebook, Instagram, TikTok, WhatsApp, and Viber separately. Nexora RealtyOS helps agencies manage property content, videos, captions, listing links, and promotional material from one central system.
+
+Include:
+
+* Upload listing once
+* Generate shareable listing links
+* Manage property videos
+* Organize reels and listing content
+* Track which listings are being promoted
+* Connect leads back to the dashboard
+* Keep property promotions organized
+
+Line:
+**Add once. Promote everywhere. Track every lead.**
+
+Design:
+Use a clean content hub style mockup with icons for Facebook, Instagram, TikTok, WhatsApp, Viber, and website.
+Keep it elegant, not flashy.
+
+---
+
+## 9. Who It Is For Section
+
+Title:
+**Built for Real-Estate Businesses in Nepal**
+
+Create cards for:
+
+### Real-Estate Agencies
+
+Manage listings, buyers, agents, follow-ups, and deals.
+
+### Brokers
+
+Look professional, share listings easily, and track buyer inquiries.
+
+### Land Developers
+
+Promote plots, manage buyer interest, and schedule site visits.
+
+### Housing & Apartment Developers
+
+Show project details, collect inquiries, track interested buyers, and manage site visits.
+
+### Rental Businesses
+
+Manage rental listings, tenant inquiries, and follow-ups.
+
+Design:
+Use soft cards with simple real-estate icons.
+
+---
+
+## 10. Pricing Section
+
+Title:
+**Simple Pricing for Every Stage of Your Real-Estate Business**
+
+Create a clean pricing section with three plans: Basic, Plus, and Pro.
+
+Currency: NPR
+
+Pricing should clearly show:
+
+* Setup Charge
+* Monthly Charge
+
+Design:
+Use light cards, not dark cards.
+Use soft borders, rounded corners, and subtle shadows.
+Highlight Plus as “Most Popular” with a soft teal or sage badge.
+
+### Basic Plan
+
+Setup Charge: **NPR 25,000**
+Monthly Charge: **NPR 3,000/month**
+
+Best for small agencies or brokers who want a professional real-estate website and basic lead capture quickly.
+
+Include:
+
+* Choose from ready-made real-estate website templates
+* Website setup in around 30 minutes after required details are provided
+* Professional real-estate website
+* Basic property listing management
+* Inquiry form
+* WhatsApp/Viber/call buttons
+* Basic lead capture
+* Mobile-friendly design
+* Basic dashboard access
+* Basic setup support
+* Up to a reasonable number of listings
+
+CTA:
+**Start Basic**
+
+### Plus Plan
+
+Setup Charge: **NPR 35,000**
+Monthly Charge: **NPR 5,000/month**
+
+Best for growing agencies that want a custom website style, CRM, social media support, and stronger lead management.
+
+Mark this plan as:
+**Most Popular**
+
+Include everything in Basic, plus:
+
+* Custom website design option
+* Agency can share its own design idea, preferred colors, reference website, or layout
+* Nexora can create a website design based on the agency’s brand
+* Lead CRM dashboard
+* Lead status tracking
+* Follow-up reminders
+* Site visit request management
+* Agent dashboard
+* Social media handling support
+* Social media content organization
+* Better analytics
+* Listing promotion support
+* Social media and property content managed from one entry point
+
+CTA:
+**Choose Plus**
+
+### Pro Plan
+
+Setup Charge: **NPR 40,000**
+Monthly Charge: **NPR 6,000/month**
+
+Best for serious agencies and developers that want full promotion, custom branding, CRM, and professional video-based marketing.
+
+Include everything in Plus, plus:
+
+* Professional property video creation support
+* Video/reel creation from a reputed real-estate content creator or media partner
+* Advanced property promotion support
+* Priority listing/content support
+* Advanced dashboard support
+* Better lead tracking workflow
+* Campaign support for selected listings
+* Stronger branding and presentation for the agency
+* Priority support
+
+CTA:
+**Go Pro**
+
+Add note:
+Custom pricing is available for large agencies, land developers, and housing/apartment projects that need special workflows, custom project pages, or dedicated campaign support.
+
+---
+
+## 11. Why Nexora RealtyOS Is Different Section
+
+Title:
+**Other Companies Build Websites. We Build the System That Helps Real-Estate Businesses Sell.**
+
+Create comparison table:
+
+### Normal Website Service
+
+* Static website
+* Limited design flexibility after delivery
+* No lead tracking
+* No follow-up system
+* No agent dashboard
+* No site visit workflow
+* No social media/video control
+* Hard to update listings
+* Does not connect listings to leads and deals
+
+### Nexora RealtyOS
+
+* Professional real-estate website
+* Ready-made templates for fast launch
+* Custom website design in Plus and Pro
+* Property listing dashboard
+* Buyer lead CRM
+* Site visit tracking
+* Follow-up reminders
+* Agent management
+* Social media and video control
+* Listings, leads, and deals in one system
+
+Design:
+Use a clean side-by-side comparison with soft red/orange for limitations and soft green/teal for Nexora benefits.
+
+---
+
+## 12. How It Works Section
+
+Title:
+**Simple Process. Powerful Result.**
+
+Steps:
+
+1. Choose your website template or request custom design
+2. We set up your agency profile
+3. We create your professional real-estate website
+4. You add or share your property listings
+5. Buyers contact you through website, call, WhatsApp, or Viber
+6. Leads are saved in your dashboard
+7. Agents follow up and schedule site visits
+8. You track progress from lead to deal
+
+Design:
+Use clean numbered steps with soft cards.
+
+---
+
+## 13. Benefits Section
+
+Title:
+**What Your Agency Gets**
+
+List benefits:
+
+* More professional online presence
+* Website ready quickly through templates
+* Custom website option for stronger branding
+* Better lead capture
+* Less missed inquiries
+* Faster follow-ups
+* Organized property listings
+* Easier site visit tracking
+* Better team coordination
+* Better social media and video workflow
+* Clear view of buyers and deals
+* More confidence when talking to serious buyers
+* More control over the full sales process
+
+Design:
+Use a light background with checkmark cards.
+
+---
+
+## 14. FAQ Section
+
+Add FAQ section with these questions and answers:
+
+### Is Nexora RealtyOS just a website?
+
+No. It includes a website, property listing system, lead CRM, site visit tracking, follow-up reminders, agent dashboard, and social media/video management.
+
+### Can we choose our own website design?
+
+Yes. Basic includes ready-made templates. Plus and Pro include custom website design options where you can share your own idea, reference website, colors, or branding style.
+
+### How fast can we get started?
+
+With ready-made templates, setup can be completed quickly after required agency details and listings are provided. Highlight “Get everything set up in 30 minutes” for template-based setup.
+
+### Can buyers contact us through WhatsApp or Viber?
+
+Yes. Buyers can contact your agency through call, WhatsApp, Viber, and inquiry forms.
+
+### Does the system help manage leads?
+
+Yes. Leads can be saved, tracked, assigned, followed up, and moved through the sales process.
+
+### Do you help with social media and videos?
+
+Yes. Social media handling is included in Plus and Pro. Pro also includes professional property video/reel creation support from a reputed content creator or media partner.
+
+### Is there custom pricing?
+
+Yes. Custom pricing is available for larger agencies, land developers, housing projects, and businesses that need advanced workflows.
+
+Design:
+Use an accordion FAQ with soft borders.
+
+---
+
+## 15. Final CTA Section
+
+Title:
+**Ready to Turn Listings Into Leads and Leads Into Deals?**
+
+Text:
+Nexora RealtyOS helps real-estate agencies and developers in Nepal move from scattered posts and missed calls to one organized digital sales system.
+
+CTA buttons:
+
+* **Book a Free Demo**
+* **Call Nexora**
+* **Choose Your Plan**
+
+Contact:
+**+977 9863594575**
+
+Tagline:
+**Listings Dekhi Leads Samma, Leads Dekhi Deals Samma**
+
+Design:
+Use a calm, premium CTA section with warm off-white or soft teal background.
+No harsh dark colors.
+
+---
+
+# Design Requirements
+
+Generate the complete landing page code in a single file if possible using HTML, CSS, and JavaScript.
+
+The page should be responsive and work beautifully on desktop and mobile.
+
+Overall style:
+
+* Placester-inspired real-estate SaaS style
+* Warm, clean, easy-going, professional
+* Soft off-white backgrounds
+* Muted sage/teal accent colors
+* Charcoal text
+* Subtle gold accents
+* Rounded corners
+* Soft shadows
+* Real-estate inspired imagery or placeholder blocks
+* Clean sections with breathing room
+* Simple icons or emoji-style icons if no icon library is used
+* Pricing cards should look premium but friendly
+* Plus plan should be highlighted as “Most Popular”
+* CTA buttons should stand out without being too bright
+* Keep the writing clear and business-friendly
+* Avoid overly technical words
+* Make the product feel valuable and easy to understand
+
+Important:
+The landing page should make it clear that Nexora RealtyOS is:
+
+* Not just a website builder
+* Not just social media posting
+* Not just a CRM
+* But a complete real-estate business operating system for Nepal
+
+Final product tagline must be shown multiple times:
+**Listings Dekhi Leads Samma, Leads Dekhi Deals Samma**

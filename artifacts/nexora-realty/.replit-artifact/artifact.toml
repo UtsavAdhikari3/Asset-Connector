@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Nexora RealtyOS"
+version = "1.0.0"
+id = "artifacts/nexora-realty"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19729
+
+[services.development]
+run = "pnpm --filter @workspace/nexora-realty run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nexora-realty", "run", "build" ]
+publicDir = "artifacts/nexora-realty/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19729"
+BASE_PATH = "/"
